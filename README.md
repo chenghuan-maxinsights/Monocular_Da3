@@ -1,6 +1,6 @@
 # Before Everything
 
-* The undistort(First half part is the same with Binocular).
+* The undistort(First half part is the same with Binocular) is same as Binocular.
 * Depending on your GPU, for instance, I used an RTX 4070 (8GB) and it is not enough for the full size image.
   The solution I use is convert it to 720P.
 
